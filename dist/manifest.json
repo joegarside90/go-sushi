@@ -2,8 +2,8 @@
   "name": "Sushi Go! Pass & Play",
   "short_name": "Sushi Go!",
   "description": "Family pass-and-play sushi card-drafting game with offline support and Gemini AI bots.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/go-sushi/",
+  "scope": "/go-sushi/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#fffbeb",
@@ -11,19 +11,19 @@
   "categories": ["games", "family"],
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/go-sushi/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/go-sushi/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon.svg",
+      "src": "/go-sushi/icons/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
